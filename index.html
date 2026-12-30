@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Japa — A Quiet Sanctuary for Daily Mantra &amp; Sadhana</title>
+  <meta
+    name="description"
+    content="My Japa is a calm, ad-free, offline-first Android mantra and japa counter with 108-bead Mala tracking, Blackout Focus, Volume Buttons, hands-free Voice cadence, sacred streaks, and optional private cloud sync."
+  />
+  <meta name="theme-color" content="#0C0B0A" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="My Japa — A Quiet Sanctuary for Daily Mantra &amp; Sadhana" />
+  <meta
+    property="og:description"
+    content="An elegant, ad-free Android mantra and japa counter crafted for stillness, offline privacy, and lasting daily discipline."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="logo.png" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html" aria-label="My Japa home">
+        <img class="brand-mark" src="logo.png" alt="" width="38" height="38" />
+        <span>My <span class="brand-accent">Japa</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#modes">Counting</a>
+        <a href="#features">Craft</a>
+        <a href="#pricing">Free &amp; Pro</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#download">Early Access</a>
+      </nav>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <svg class="hero-geometry" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+        <circle cx="300" cy="300" r="288" stroke="#C8A96A" stroke-width="0.7" stroke-opacity="0.35" />
+        <circle cx="300" cy="300" r="236" stroke="#C8A96A" stroke-width="0.7" stroke-opacity="0.28" stroke-dasharray="2 10" />
+        <circle cx="300" cy="300" r="184" stroke="#E6CE8E" stroke-width="0.65" stroke-opacity="0.26" />
+        <circle cx="300" cy="300" r="126" stroke="#C8A96A" stroke-width="0.6" stroke-opacity="0.2" />
+        <path d="M300 40 L300 560 M40 300 L560 300" stroke="#C8A96A" stroke-width="0.5" stroke-opacity="0.16" />
+      </svg>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Android · Offline-First · Ad-Free
+          </div>
+          <h1>Every chant, held in <em>stillness.</em></h1>
+          <p class="hero-lead">
+            My Japa is a serene counting sanctuary sculpted for daily mantra, vows, and mindful repetition. Count effortlessly with eyes closed — by touch, volume keys, blackout focus, or on-device voice cadence — with zero ads and complete privacy.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">Join Early Access</a>
+            <a class="btn btn-secondary" href="#pricing">Explore Free &amp; Pro</a>
+          </div>
+          <div class="trust-row">
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Zero ads, ever
+            </span>
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              No forced sign-in
+            </span>
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Private on-device voice
+            </span>
+          </div>
+        </div>
+
+        <!-- Live Interactive Monolith Preview -->
+        <div class="phone-stage" aria-label="Interactive My Japa counter preview">
+          <div class="phone-halo" id="phone-halo" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-notch" aria-hidden="true"></div>
+
+              <div class="streak-ribbon">
+                <span class="streak-ribbon-left">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.7 2.2c.3 3.4-1.6 5.4-3.1 7.1-1.3 1.4-2.1 2.7-2.1 4.6 0 2.7 2.2 5 5 5 3.1 0 5.5-2.6 5.5-6 0-3.2-2-6.5-5.3-10.7z" />
+                  </svg>
+                  7d sadhana
+                </span>
+                <div class="streak-dots" aria-hidden="true">
+                  <span class="streak-dot active"></span>
+                  <span class="streak-dot active"></span>
+                  <span class="streak-dot active"></span>
+                  <span class="streak-dot active"></span>
+                  <span class="streak-dot active"></span>
+                  <span class="streak-dot active"></span>
+                  <span class="streak-dot active"></span>
+                </div>
+              </div>
+
+              <div class="mock-counter-header">
+                <div class="mock-counter-kicker">Interactive Preview</div>
+                <div class="mock-counter-name">Morning Japa</div>
+              </div>
+
+              <div class="ring-wrap">
+                <div class="ring-ripple" id="ring-ripple" aria-hidden="true"></div>
+                <svg class="ring-svg" viewBox="0 0 200 200" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#F5E5B8" />
+                      <stop offset="52%" stop-color="#C8A96A" />
+                      <stop offset="100%" stop-color="#8B7240" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="ring-dial" cx="100" cy="100" r="95" />
+                  <circle class="ring-track" cx="100" cy="100" r="85" />
+                  <circle class="ring-progress" id="ring-progress" cx="100" cy="100" r="85" />
+                </svg>
+                <div class="ring-center">
+                  <div class="count-number" id="mock-count">0</div>
+                  <div class="mala-pill" id="mock-mala">0M · 0/108</div>
+                </div>
+              </div>
+
+              <div class="mock-controls">
+                <button class="mock-btn" id="mock-minus" type="button" aria-label="Subtract one">−</button>
+                <button class="mock-btn mock-btn-plus" id="mock-plus" type="button" aria-label="Add one count">+</button>
+                <button class="mock-btn" id="mock-reset" type="button" aria-label="Reset preview counter">↺</button>
+              </div>
+
+              <div class="mock-footer">
+                <span>108 beads · 1 Mala</span>
+                <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">Chime: Off</button>
+              </div>
+            </div>
+          </div>
+          <p class="phone-caption">Tap <strong>+</strong> to feel the 108-bead Mala dial right here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Quote Interlude -->
+    <section class="quote-band reveal">
+      <div class="container">
+        <div class="ornament" aria-hidden="true"><span class="ornament-diamond"></span></div>
+        <p class="quote-text">“Quiet the screen. Keep the cadence. Let every bead remain deeply, unmistakably yours.”</p>
+        <div class="quote-caption">Designed for Undistracted Daily Sadhana</div>
+      </div>
+    </section>
+
+    <!-- Interactive Counting Modes -->
+    <section class="section" id="modes">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Four Ways to Count</span>
+          <h2>Practice without lifting your gaze</h2>
+          <p class="section-subtitle">
+            Whether seated before dawn, walking quietly, or resting in low light, My Japa adapts to the way you chant.
+          </p>
+        </div>
+
+        <div class="modes-shell reveal">
+          <div class="modes-tabs" role="tablist" aria-label="Counting modes">
+            <button class="mode-tab active" type="button" role="tab" aria-selected="true" data-mode="tap">Tap-Anywhere</button>
+            <button class="mode-tab" type="button" role="tab" aria-selected="false" data-mode="blackout">Blackout Focus</button>
+            <button class="mode-tab" type="button" role="tab" aria-selected="false" data-mode="volume">Volume Buttons</button>
+            <button class="mode-tab" type="button" role="tab" aria-selected="false" data-mode="voice">On-Device Voice</button>
+          </div>
+
+          <div class="mode-panel" id="mode-panel" role="tabpanel">
+            <div class="mode-emblem" id="mode-emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <div>
+              <h3 id="mode-title">Tap-Anywhere Sanctuary</h3>
+              <p id="mode-desc">
+                Lock the canvas so the entire screen becomes a single calm bead. Close your eyes, tap gently anywhere on the glass, and let refined haptic ticks mark every repetition with zero accidental mis-taps.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft & Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Considered Craft</span>
+          <h2>Quiet tools that vanish into devotion</h2>
+          <p class="section-subtitle">
+            Every surface, chime, and sync cycle is tuned for serenity, battery thrift, and lasting consistency.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c2 4 6 6.8 6 11a6 6 0 1 1-12 0c0-3 1.7-5.5 3.6-7.6" />
+              </svg>
+            </div>
+            <h3>Sacred Streaks &amp; Grace Days</h3>
+            <p>Honor real consistency with a minimal daily streak ribbon, milestone reflections, gentle reminders, and automatic Grace Days when travel or illness interrupts a day.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <h3>108-Bead Mala &amp; Om Chime</h3>
+            <p>Malas tally seamlessly beside daily targets and lifetime vows. Feel delicate haptic beads and hear a soft chime — or your own chosen Om audio — upon completion.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="4" />
+                <path d="M8 12h8M12 8v8" />
+              </svg>
+            </div>
+            <h3>Home-Screen Quick Widget</h3>
+            <p>Glance at today's count and active streak flame, then tap <strong>+</strong> straight from your Android home screen without even unlocking the full app.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="17" rx="3" />
+                <path d="M8 2v4M16 2v4M3 10h18" />
+              </svg>
+            </div>
+            <h3>3-Year Calendar &amp; Notes</h3>
+            <p>Browse heat-shaded devotion calendars, keep brief private reflections, inspect lifetime trends, and export clean CSV or PDF keepsakes anytime.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3" />
+              </svg>
+            </div>
+            <h3>On-Device Voice Cadence</h3>
+            <p>Hands-free listening measures chant rhythm strictly in temporary memory. Zero recordings are stored, uploaded, or transmitted outside your device.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.5 19a4.5 4.5 0 0 0 .5-8.97A6 6 0 0 0 6.2 9.2 4 4 0 0 0 6.5 19h11z" />
+              </svg>
+            </div>
+            <h3>Offline-First &amp; Batched Sync</h3>
+            <p>Every tap saves instantly to on-device storage so budget phones remain effortlessly fluid. Optional Pro backup batches compact summaries to your private Firebase vault.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Three Quiet Steps</span>
+          <h2>A ritual built to last years</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <div class="step-number">01</div>
+            <h3>Set your intention</h3>
+            <p>Begin immediately in private offline mode or sign in with Google. Name your mantra or sankalpa and choose an optional daily or lifetime goal.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-number">02</div>
+            <h3>Count in stillness</h3>
+            <p>Move seamlessly between tactile touch, tap-anywhere lock, physical volume keys, true-black AMOLED focus, or hands-free voice detection.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-number">03</div>
+            <h3>Preserve your journey</h3>
+            <p>Review Malas, streaks, and multi-year history at a glance — with optional encrypted-in-transit cloud backup whenever you switch phones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Honest Pricing</span>
+          <h2>Generously free at its core</h2>
+          <p class="section-subtitle">
+            Keep your daily mantra practice completely free with zero ads. Upgrade only when you want multiple vows, private cloud backup, or deep archives.
+          </p>
+        </div>
+
+        <div class="prelaunch-note reveal">
+          <strong>Pre-launch gift:</strong> All Pro capabilities are currently unlocked free for early testers. Live Google Play billing activates after public release, with exact local pricing shown before you confirm.
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <span class="plan-badge">Core</span>
+            <h3 class="plan-title">Free</h3>
+            <div class="plan-price">₹0 <span>forever · no ads</span></div>
+            <ul class="plan-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                1 active counter with unlimited local taps
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Tap-anywhere, blackout, volume keys &amp; voice mode
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                108-bead Mala tracking, haptics &amp; built-in chimes
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Daily streak ribbon, reminders &amp; home widget
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                1 welcome Streak Grace Day
+              </li>
+            </ul>
+            <a class="btn btn-secondary" href="#download">Start Free</a>
+          </article>
+
+          <article class="price-card featured reveal">
+            <span class="plan-badge">Most Loved · Pre-Launch Free</span>
+            <h3 class="plan-title">My Japa Pro</h3>
+            <div class="plan-price">₹29 / mo <span>less than ₹1 a day · monthly plan</span></div>
+            <ul class="plan-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Unlimited separate counters for every mantra &amp; vow
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Private batched cloud backup &amp; restore via Firebase
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Weekly, monthly, yearly &amp; lifetime analytics
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                CSV &amp; PDF progress report exports
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                Custom Om completion audio &amp; 3 Grace Days / month
+              </li>
+            </ul>
+            <a class="btn btn-primary" href="#download">Explore Early Access</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="privacy-box reveal">
+          <div>
+            <span class="section-kicker">Sacred Privacy</span>
+            <h3>Your practice belongs only to you</h3>
+            <p>
+              Hands-free voice detection analyzes cadence strictly in memory on your device — nothing is ever recorded, saved, or uploaded. Optional cloud backup encrypts data in transit (TLS) and at rest on Google Firebase, locked strictly to your own account. No ads, no data brokers, and no email addresses or mantra names in diagnostics.
+            </p>
+          </div>
+          <div class="privacy-links">
+            <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+            <a class="btn btn-secondary" href="terms.html">Read Terms of Use</a>
+            <a class="btn btn-secondary" href="delete-account.html">Account Deletion Guide</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-kicker">Questions</span>
+          <h2>Frequently asked</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Does My Japa work completely offline?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Yes. Every tap, streak, daily note, and setting is saved locally on your phone. You never need an internet connection to count.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Is microphone audio uploaded in hands-free voice mode?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Never. Voice cadence runs strictly on-device in memory and discards every audio sample instantly. Listening also pauses automatically whenever you leave the Home tab or background the app.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>How does cloud backup handle thousands of taps?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>For signed-in Pro users, My Japa combines taps locally and syncs compact daily summaries to your private Firebase vault instead of sending every tap. Data is protected with TLS in transit and encryption at rest.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Will it run smoothly on older or budget Android phones?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Yes. My Japa uses local SQLite storage, lightweight Jetpack Compose UI, zero ad SDKs, and restrained animations engineered for responsiveness on Android 7.0+ devices.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>How do I cancel a subscription or delete my account?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <p>Subscriptions are managed anytime in Google Play Store → Payments &amp; subscriptions → Subscriptions. To permanently erase your account and cloud records, use Delete Account inside My Japa Settings or visit our <a href="delete-account.html">account deletion page</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="ornament" style="margin-bottom: 24px;" aria-hidden="true"><span class="ornament-diamond"></span></div>
+          <span class="section-kicker">Coming to Google Play</span>
+          <h2>Begin your next 108 in calm focus</h2>
+          <p>
+            My Japa is entering early testing on Android with every Pro feature unlocked for our founding community. Write to us to join closed testing or share your thoughts.
+          </p>
+          <div class="download-actions">
+            <span class="play-pill">Android 7.0+ · Ad-Free Launch</span>
+            <a class="btn btn-primary" href="mailto:mantraaksha@gmail.com?subject=My%20Japa%20Early%20Access%20%26%20Feedback">Request Early Access</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-brand-wrap">
+        <img class="footer-logo" src="logo.png" alt="" width="28" height="28" />
+        <span class="footer-brand">MY <span class="brand-accent">JAPA</span></span>
+        <span>© <span data-year>2026</span> · Crafted for quiet daily practice.</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="delete-account.html">Delete Account</a>
+        <a href="mailto:mantraaksha@gmail.com">mantraaksha@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

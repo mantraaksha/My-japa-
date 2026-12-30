@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account &amp; Data — My Japa</title>
+  <meta name="description" content="How to permanently delete your My Japa account and associated cloud data." />
+  <meta name="theme-color" content="#141414" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html" aria-label="My Japa home">
+        <img class="brand-mark" src="logo.png" alt="" width="38" height="38" />
+        <span>My <span class="brand-accent">Japa</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container">
+        <span class="section-kicker">Data Control</span>
+        <h1>Delete Your Account &amp; Data</h1>
+        <p class="legal-meta">App: My Japa (Android) · Developer support: mantraaksha@gmail.com</p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="container">
+        <div class="legal-card">
+          <h2>Option 1: Delete directly inside the app (instant)</h2>
+          <p>
+            If you still have My Japa installed on your Android device, you can permanently delete your account and cloud data right away:
+          </p>
+          <ol>
+            <li>Open <strong>My Japa</strong> and sign in with the Google account you want to delete.</li>
+            <li>Go to the <strong>Settings</strong> tab.</li>
+            <li>Scroll to <strong>Delete Account</strong> and confirm the permanent deletion prompt.</li>
+          </ol>
+          <p>
+            If you used <strong>Offline Mode</strong> or <strong>Demo Mode</strong> without signing in, no cloud account was ever created — clearing app storage or uninstalling My Japa immediately removes all local data from your device.
+          </p>
+
+          <h2>Option 2: Request deletion by email (if uninstalled)</h2>
+          <p>
+            If you already uninstalled the app and want us to remove your cloud account and synced data, email us from the Google account address linked to My Japa:
+          </p>
+          <p>
+            <a class="btn btn-primary" href="mailto:mantraaksha@gmail.com?subject=My%20Japa%20Account%20Deletion%20Request&amp;body=Please%20permanently%20delete%20my%20account%20in%20My%20Japa%20and%20all%20associated%20cloud%20data.">
+              Request Deletion via Email
+            </a>
+          </p>
+          <p>
+            Send to <a href="mailto:mantraaksha@gmail.com">mantraaksha@gmail.com</a> with the subject <strong>"My Japa Account Deletion Request"</strong>. We process verified requests promptly (typically within 7 business days) and send a confirmation reply once deleted.
+          </p>
+
+          <h2>What data is deleted</h2>
+          <ul>
+            <li>Your Firebase Authentication account record (basic Google profile identifier and email linked to My Japa).</li>
+            <li>All cloud-synced counters, names, targets, daily count totals, event summaries, and daily notes stored in Cloud Firestore.</li>
+            <li>All local counters, notes, streaks, and preferences on the device when deleted in-app or uninstalled.</li>
+          </ul>
+
+          <h2>What is retained or handled separately</h2>
+          <ul>
+            <li><strong>Google Play Subscriptions:</strong> Deleting your My Japa account does <em>not</em> automatically cancel an active Google Play subscription. Cancel anytime in <strong>Google Play Store → Payments &amp; subscriptions → Subscriptions</strong>.</li>
+            <li><strong>Aggregate diagnostics:</strong> Non-identifying crash reports and aggregate analytics already collected contain no email address, raw user ID, counter names, or notes, and expire automatically according to standard Firebase retention limits.</li>
+            <li><strong>Billing records:</strong> Payment receipts and tax records are managed solely by Google Play under Google's own retention policies.</li>
+          </ul>
+
+          <h2>Questions</h2>
+          <p>
+            Read our full <a href="privacy.html">Privacy Policy</a> or contact <a href="mailto:mantraaksha@gmail.com">mantraaksha@gmail.com</a> if you need any help.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span data-year>2026</span> My Japa.</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:mantraaksha@gmail.com">mantraaksha@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
